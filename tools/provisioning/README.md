@@ -1,5 +1,7 @@
 # Device-stored secrets over USB
 
+> **4.0-inch ESP32-S3:** Read the [board porting guide](../../docs/bringup-4inch.md) first. The ES3C28P upload examples target only the 2.8-inch board.
+
 Provision once, then build/upload applications without secrets in the workspace.
 The tool uses the Linux serial port directly and needs only a C++17 compiler;
 it builds its executable under ignored `.test-results/`. It locks the serial

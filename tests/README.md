@@ -1,5 +1,7 @@
 # Repeatable board diagnostics
 
+> **4.0-inch ESP32-S3:** Read the [board porting guide](../docs/bringup-4inch.md) first. The ES3C28P upload examples target only the 2.8-inch board.
+
 Run the same checks on each physical board. Select a board profile explicitly;
 record the PCB revision and unit identifier as well as the model. A build proves
 compilation; a serial report proves communication; visual checks need a person.

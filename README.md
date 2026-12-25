@@ -1,8 +1,16 @@
-# ESP32-S3 touchscreen starter kit · LCDWIKI ES3C28P
+# esp_board_base · ESP32-S3 touchscreen starter kit
 
-Build an LVGL touchscreen app for the **240 × 320 capacitive ES3C28P** with
-Arduino and PlatformIO. Start with a working counter, test the board, or load
-Wi-Fi over USB. Each firmware runs independently and uses the same partition map.
+Build an LVGL app with Arduino and PlatformIO. Start with a touchscreen
+counter, test the hardware, or provision Wi-Fi over USB.
+
+**Using a 4.0-inch board?** Start with the [4.0-inch bring-up guide](docs/bringup-4inch.md)
+before uploading **any** firmware, including provisioning. If the PCB says
+**LCDWIKI ES3C40P**, the likely changes are a 320 × 480 ST7796S display,
+FT6336U touch setup and a new board profile. Other 4.0-inch boards may use
+different buses and pins. No 4.0-inch environment is included yet.
+
+The environments and upload commands below target **LCDWIKI ES3C28P**
+(2.8-inch, 240 × 320) only. All three applications share its partition map.
 
 | Choose a firmware | PlatformIO environment | What you'll see |
 | --- | --- | --- |
@@ -10,7 +18,7 @@ Wi-Fi over USB. Each firmware runs independently and uses the same partition map
 | [Bring-up](apps/bringup/) | `bringup_es3c28p` (default) | RGB and audio controls, display and touch tests, Wi-Fi setup, LAN and HTTPS diagnostics. |
 | [Provision](apps/provision/) | `provision_es3c28p` | A dark screen is normal. This USB-only firmware writes credentials without enabling the radio. |
 
-## Run the counter
+## Run the counter on ES3C28P
 
 Check the [board and pinout](docs/hardware.md) first: ESP32-S3, 16 MiB flash,
 8 MiB OPI PSRAM, ILI9341V and FT6336G. Use a USB data cable. Upload replaces

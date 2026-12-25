@@ -1,5 +1,7 @@
 # ES3C28P hardware
 
+> **4.0-inch ESP32-S3:** Read the [board porting guide](./bringup-4inch.md) first. The ES3C28P upload examples target only the 2.8-inch board.
+
 The [manufacturer board page](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display) identifies the touchscreen variant as ES3C28P and confirms the ESP32-S3, 16 MB flash, 8 MB OPI PSRAM, 240 × 320 ILI9341V display, FT6336G touch, and 2.4 GHz Wi-Fi. Match the actual PCB revision before using these assignments.
 
 Use the [official Arduino demo manual, pin table on pages 3–5](https://www.lcdwiki.com/res/ES3C28P/2.8inch_ES3C28P_ES3N28P_arduino_Demo_Instructions.pdf) for the following implementation details:

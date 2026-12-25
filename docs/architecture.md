@@ -1,5 +1,7 @@
 # Repository architecture
 
+> **4.0-inch ESP32-S3:** Read the [board porting guide](./bringup-4inch.md) first. The ES3C28P upload examples target only the 2.8-inch board.
+
 ## Ownership
 
 | Location | Responsibility |

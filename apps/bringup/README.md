@@ -1,5 +1,7 @@
 # Bring-up application
 
+> **4.0-inch ESP32-S3:** Read the [board porting guide](../../docs/bringup-4inch.md) first. The ES3C28P upload examples target only the 2.8-inch board.
+
 This application owns hardware reports, diagnostic screens, the example LAN
 protocol, HTTPS test sequence and RGB/audio tests. Shared drivers and Wi-Fi
 live under [shared](../../shared/README.md).
