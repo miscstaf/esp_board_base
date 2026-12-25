@@ -1,0 +1,17 @@
+.venv/
+.pio/
+.pio-core/
+.test-results/
+__pycache__/
+config/application.local.h
+config/*.local.*
+config/secrets.json
+.vscode/
+.env
+.env.*
+*.log
+*.bin
+*.elf
+*.key
+docs/results/*
+!docs/results/TEMPLATE.md
